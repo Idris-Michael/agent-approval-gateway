@@ -1,6 +1,8 @@
 # agent-approval-gateway
 
-[![CI](https://github.com/Idris-Michael/agent-approval-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/Idris-Michael/agent-approval-gateway/actions/workflows/ci.yml)
+[![CI](https://github.com/Idris-Michael/agent-approval-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/Idris-Michael/agent-approval-gateway/actions/workflows/ci.yml) ![Ecosystem: Claude Code / MCP](https://img.shields.io/badge/ecosystem-Claude%20Code%20%2F%20MCP-D97757)
+
+> **Sandbox mode:** Partly. The payments and customer systems are stubs; the model and the Telegram approval run for real.
 
 **Let an AI agent ask for anything, but only let it *do* sensitive things after a named person has
 approved the exact request on their phone.**
