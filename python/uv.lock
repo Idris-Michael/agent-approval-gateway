@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -571,7 +571,7 @@ wheels = [
 
 [[package]]
 name = "langgraph"
-version = "1.2.23"
+version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "langchain-core" },
@@ -581,9 +581,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "xxhash" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/be/ef/5498873952b2b5fab8707d3ef1f9960ee44ada25deb379924bb1715c2f28/langgraph-1.2.23.tar.gz", hash = "sha256:c405d9c750730e252b07f66d78fc3d7ace7d42414172fdf392c97d0143c7b041", size = 800739, upload-time = "2026-11-19T05:32:57.741Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/44/d5/25cbfe77e1a433359ead8c63ef61115e0a682d70c930465a63085231db31/langgraph-1.3.1.tar.gz", hash = "sha256:e0169822ea2e976dce37c8f29e377c529ddae78ffed013491315a5a11fd5fe77", size = 801502, upload-time = "2026-12-10T01:27:59.179Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ff/7b/67cfd61010f705c7bac85ee1378b42ed6b87c984d4aa3a9e4b9c0d5a5a2a/langgraph-1.2.23-py3-none-any.whl", hash = "sha256:148eb984aed7641248875634f9b06ec8965aa2582751483c186527eed38c2c06", size = 264483, upload-time = "2026-11-19T05:32:56.552Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/89/cadcd349a9b3c537039c5d3f3750a5afe90969cb61bcc8887f83f58e9756/langgraph-1.3.1-py3-none-any.whl", hash = "sha256:9c7dfa7065daa5e8641c3ab3958166b3576fa3c911802a2ebe74995586958fe1", size = 270850, upload-time = "2026-12-10T01:27:57.54Z" },
 ]
 
 [[package]]
